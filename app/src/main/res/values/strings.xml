@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zakodix PDF Lite</string>
+    <string name="empty_subtitle">Fast and simple PDF viewer.\nOpen a PDF file to start reading.</string>
+    <string name="open_pdf">Choose PDF</string>
+    <string name="recent_file">Recent file</string>
+    <string name="open_file">Open file</string>
+    <string name="back">Back</string>
+    <string name="loading">Opening…</string>
+    <string name="open_failed">Couldn\'t open the PDF.\nThe file may be damaged or password-protected.</string>
+    <string name="page_counter">%1$d / %2$d</string>
+    <string name="page_description">Page %1$d of %2$d</string>
+    <string name="choose_pdf">Open PDF</string>
+
+    <!-- Developer / About -->
+    <string name="developer_name">Zakodix Tech Group</string>
+    <string name="developer_website_url" translatable="false">https://zakodix.tech/</string>
+    <string name="developer_website_display" translatable="false">zakodix.tech</string>
+    <string name="developer_footer">© 2026 Zakodix Tech Group · zakodix.tech</string>
+    <string name="about">About</string>
+    <string name="about_close">Close</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_description">A lightweight and fast PDF viewer for Android.\nNo ads, no internet access, no unnecessary permissions.</string>
+    <string name="about_developer_label">Developer</string>
+    <string name="about_website_label">Website</string>
+    <string name="about_copyright">© 2026 Zakodix Tech Group</string>
+    <string name="link_open_failed">Couldn\'t open the link</string>
+</resources>

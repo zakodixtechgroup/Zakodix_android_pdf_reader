@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zakodix PDF Lite</string>
+    <string name="empty_subtitle">Быстрый и простой просмотр PDF.\nОткройте PDF-файл, чтобы начать чтение.</string>
+    <string name="open_pdf">Выбрать PDF</string>
+    <string name="recent_file">Недавний файл</string>
+    <string name="open_file">Открыть файл</string>
+    <string name="back">Назад</string>
+    <string name="loading">Открытие…</string>
+    <string name="open_failed">Не удалось открыть PDF.\nВозможно, файл повреждён или защищён паролем.</string>
+    <string name="page_counter">%1$d / %2$d</string>
+    <string name="page_description">Страница %1$d из %2$d</string>
+    <string name="choose_pdf">Открыть PDF</string>
+
+    <!-- Developer / About -->
+    <string name="developer_name">Zakodix Tech Group</string>
+    <string name="developer_footer">© 2026 Zakodix Tech Group · zakodix.tech</string>
+    <string name="about">О приложении</string>
+    <string name="about_close">Закрыть</string>
+    <string name="about_version">Версия %1$s</string>
+    <string name="about_description">Лёгкий и быстрый просмотр PDF-файлов на Android.\nБез рекламы, без доступа в интернет и без лишних разрешений.</string>
+    <string name="about_developer_label">Разработчик</string>
+    <string name="about_website_label">Сайт</string>
+    <string name="about_copyright">© 2026 Zakodix Tech Group</string>
+    <string name="link_open_failed">Не удалось открыть ссылку</string>
+</resources>
