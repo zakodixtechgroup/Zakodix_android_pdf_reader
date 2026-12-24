@@ -73,7 +73,8 @@ $env:GRADLE_USER_HOME='D:\path\to\gradle-home'   # необязательно
 .\gradlew.bat assembleRelease
 ```
 
-Готовый APK: `app\build\outputs\apk\release\app-release.apk`.
+Готовый APK: `app\build\outputs\apk\release\Zakodix-PDF-Lite-v1.0.0.apk`.
+Задача `assembleRelease` также автоматически копирует его в `dist\Zakodix-PDF-Lite-v1.0.0.apk`.
 
 Другие полезные задачи:
 
@@ -101,6 +102,10 @@ VERSION_NAME=1.0.0
 `major × 10000 + minor × 100 + patch` (например, `1.0.0` → `10000`, `1.0.1` → `10001`, `1.1.0` → `10100`).
 Схема соответствует [Semantic Versioning](https://semver.org/lang/ru/).
 
+Имена собранных APK тоже привязаны к версии:
+`app\build\outputs\apk\release\Zakodix-PDF-Lite-v<версия>.apk` (и копия в `dist\`) для release,
+`app\build\outputs\apk\debug\Zakodix-PDF-Lite-v<версия>-debug.apk` для debug.
+
 ### Как выпустить новую версию
 
 1. Обновите `VERSION_NAME` в `version.properties` (например, `1.0.1`).
@@ -112,7 +117,7 @@ VERSION_NAME=1.0.0
    git tag -a v1.0.1 -m "Zakodix PDF Lite 1.0.1"
    git push origin main --tags
    ```
-4. Соберите `app-release.apk` и прикрепите его к GitHub Release для тега `v1.0.1`.
+4. Соберите `Zakodix-PDF-Lite-v1.0.1.apk` (появится в `app\build\outputs\apk\release\` и в `dist\`) и прикрепите его к GitHub Release для тега `v1.0.1`.
 
 История версий: [`CHANGELOG.md`](CHANGELOG.md).
 

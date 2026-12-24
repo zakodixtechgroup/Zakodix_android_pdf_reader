@@ -1,4 +1,5 @@
 import java.util.Properties
+import org.gradle.api.tasks.Copy
 
 plugins {
     id("com.android.application")
@@ -69,4 +70,30 @@ android {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
     }
+}
+
+// Versioned, human-readable APK names:
+//   release -> Zakodix-PDF-Lite-v1.0.0.apk
+//   debug   -> Zakodix-PDF-Lite-v1.0.0-debug.apk
+androidComponents {
+    onVariants { variant ->
+        val suffix = if (variant.buildType == "release") "" else "-${variant.name}"
+        variant.outputs.forEach { output ->
+            output.outputFileName.set("Zakodix-PDF-Lite-v$appVersionName$suffix.apk")
+        }
+    }
+}
+
+// Copies the versioned release APK into dist/ right after assembleRelease.
+val exportReleaseApk = tasks.register<Copy>("exportReleaseApk") {
+    group = "distribution"
+    description = "Copies the versioned release APK into dist/"
+    from(layout.buildDirectory.dir("outputs/apk/release")) {
+        include("Zakodix-PDF-Lite-v$appVersionName.apk")
+    }
+    into(rootProject.layout.projectDirectory.dir("dist"))
+}
+
+tasks.matching { it.name == "assembleRelease" }.configureEach {
+    finalizedBy(exportReleaseApk)
 }

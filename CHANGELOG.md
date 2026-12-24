@@ -37,3 +37,4 @@
 
 - Только системные API (`PdfRenderer`), без сторонних библиотек и разрешений.
 - Release-сборка с R8 и сокращением ресурсов; ноль runtime-зависимостей; размер APK ≈ 36 КБ.
+- Имена APK привязаны к версии: `Zakodix-PDF-Lite-v1.0.0.apk` (release, автоматически копируется в `dist\`) и `Zakodix-PDF-Lite-v1.0.0-debug.apk` (debug).
